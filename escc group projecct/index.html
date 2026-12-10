@@ -1,454 +1,136 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2"><title>Forma — Make your website</title><link rel="stylesheet" href="styles.css">
-    <!-- HTML structure: edit the form and preview layout here. -->
-    <!-- Styles live in styles.css and behavior lives in script.js. -->
-  </head>
-  <body>
-    <header class="top">
-      <a class="brand" href="#home"><span class="mark">✳</span> forma</a>
-      <nav class="top-nav">
-        <a href="#how-it-works">How it works</a><a href="#examples">Examples</a><a class="nav-cta" href="#creator">Start creating <span>↗</span></a>
-      </nav>
-    </header>
-    <main id="home">
-      <section class="hero-wrap">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="eyebrow-line"></span>YOUR IDEA, ONLINE
-          </div>
-          <h1>
-            A website that starts with <em>you.</em>
-          </h1>
-          <p>
-            Tell Forma what you do. Get a complete website made around your idea, your style, and your people.
-          </p>
-          <div class="hero-actions">
-            <a href="#creator" class="hero-cta">Create your website <span>↗</span></a><a href="#examples" class="text-link">Explore what you can make <span>↓</span></a>
-          </div>
-          <div class="hero-proof">
-            <div class="proof-avatars">
-              <span>✳</span><span>✦</span><span>◒</span>
-            </div>
-            <span>From first idea to finished website.<br><strong>No code needed.</strong></span>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <title>Forma — build a website that feels like you</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Forma home">
+      <img src="assets/tree-logo.svg" alt="" class="brand-mark">
+      <span>forma</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#how">How it works</a>
+      <a href="#templates">Templates</a>
+      <a class="nav-button" href="#builder">Start creating <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR IDEA, MADE REAL</p>
+        <h1>A website that starts with <em>you.</em></h1>
+        <p class="hero-description">Choose a design, tell us what you do, and make a complete four-page website with your own words, photos, and style.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#builder">Build my website <span aria-hidden="true">↗</span></a>
+          <a class="quiet-link" href="#templates">Explore templates <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✳</span><span>Four real pages. Your colors and photos.<br><strong>Ready to download and customize.</strong></span></div>
+      </div>
+
+      <div class="hero-visual" aria-label="Website preview example">
+        <div class="visual-orbit"></div>
+        <div class="visual-badge badge-top"><span>✳</span> BUILT AROUND YOUR BRIEF</div>
+        <div class="browser-card">
+          <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span>yourbrand.com</span><span>···</span></div>
+          <div class="sample-site">
+            <div class="sample-nav"><strong>Sunday Studio</strong><span>Home&nbsp;&nbsp; About&nbsp;&nbsp; Services</span><b>Book now ↗</b></div>
+            <div class="sample-hero"><div><small>MOVE WITH INTENTION</small><h2>Find your<br><em>own rhythm.</em></h2><p>A little space to breathe, move, and feel like yourself again.</p></div><div class="sample-art"><span class="sample-sun"></span><span class="sample-leaf leaf-one"></span><span class="sample-leaf leaf-two"></span><span class="sample-vase"></span></div></div>
+            <div class="sample-bottom"><span>FOUR CONNECTED PAGES</span><span>Brooklyn, New York</span></div>
           </div>
         </div>
-        <div class="hero-art">
-          <div class="art-glow">
-          </div>
-          <div class="floating-label label-top">
-            <span class="mini-spark">✳</span> YOUR BRAND, YOUR WAY
-          </div>
-          <div class="browser-mock">
-            <div class="mock-toolbar">
-              <div class="mock-dots">
-                <i></i><i></i><i></i>
-              </div>
-              <span>yournewsite.com</span><span class="mock-menu">···</span>
-            </div>
-            <div class="mock-site">
-              <div class="mock-nav">
-                <strong>Sunday Studio</strong><span>About&nbsp;&nbsp; Classes&nbsp;&nbsp; Visit us</span><b>Book a class ↗</b>
-              </div>
-              <div class="mock-hero">
-                <div class="mock-copy">
-                  <small>MOVE WITH INTENTION</small>
-                  <h2>
-                    Find your<br><i>own rhythm.</i>
-                  </h2>
-                  <p>
-                    A little space to breathe, move, and feel like yourself again.
-                  </p>
-                  <b>Explore classes&nbsp; ↗</b>
-                </div>
-                <div class="mock-image">
-                  <div class="mock-sun">
-                  </div>
-                  <div class="mock-plant plant-one">
-                  </div>
-                  <div class="mock-plant plant-two">
-                  </div>
-                  <div class="mock-pot">
-                  </div>
-                </div>
-              </div>
-              <div class="mock-footer">
-                <span>GROUND YOURSELF</span><span>Brooklyn, New York</span>
-              </div>
-            </div>
-          </div>
-          <div class="floating-label label-bottom">
-            <span class="label-check">✓</span> READY TO PUBLISH
-          </div>
-          <div class="art-scribble">
-            made for<br>what's next
-          </div>
+        <div class="visual-badge badge-bottom"><span>✓</span> DOWNLOAD YOUR SITE AS A ZIP</div>
+        <p class="hand-note">made for<br>what's next</p>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="What Forma creates"><span>✳</span> Pick a template <i>·</i> Add your story <i>·</i> Upload your photos <i>·</i> Download four linked pages <span>✳</span></section>
+
+    <section class="steps section-wrap" id="how">
+      <div class="section-heading"><div><p class="eyebrow">THREE EASY STEPS</p><h2>From first thought<br>to <em>finished site.</em></h2></div><p>No coding experience needed. You shape the brief and Forma builds the first draft.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><span class="step-symbol">✎</span><h3>Tell us about it</h3><p>Share the name, audience, services, contact details, and any important information.</p></article>
+        <article class="step-card"><span class="step-number">02</span><span class="step-symbol">✳</span><h3>Choose your direction</h3><p>Pick from six templates, set an accent color, and bring your logo and photos.</p></article>
+        <article class="step-card"><span class="step-number">03</span><span class="step-symbol">↗</span><h3>Download all four pages</h3><p>Your ZIP includes Home, About, Services, and Contact pages with working links.</p></article>
+      </div>
+    </section>
+
+    <section class="template-section" id="templates">
+      <div class="section-wrap">
+        <div class="section-heading template-heading"><div><p class="eyebrow">SIX STARTING POINTS</p><h2>Pick a look.<br><em>Make it yours.</em></h2></div><a href="#builder" class="quiet-link">Open the builder <span aria-hidden="true">↗</span></a></div>
+        <div class="template-grid" id="templateGrid" aria-label="Website templates">
+          <a class="template-card template-editorial" href="template-editorial.html"><span class="template-label">01 · EDITORIAL</span><span class="template-preview"><b>Sunday Studio</b><strong>Find your<br><i>own rhythm.</i></strong><small>CALM · WARM · TIMELESS</small></span><span class="template-use">View template page <b>↗</b></span></a>
+          <a class="template-card template-minimal" href="template-minimal.html"><span class="template-label">02 · MINIMAL</span><span class="template-preview"><b>FORM / OBJECTS</b><strong>Less, but<br><i>better.</i></strong><small>CRISP · OPEN · MODERN</small></span><span class="template-use">View template page <b>↗</b></span></a>
+          <a class="template-card template-bold" href="template-bold.html"><span class="template-label">03 · BOLD</span><span class="template-preview"><b>NO SMALL PLANS</b><strong>Make some<br><i>noise.</i></strong><small>LOUD · GRAPHIC · BRIGHT</small></span><span class="template-use">View template page <b>↗</b></span></a>
+          <a class="template-card template-playful" href="template-playful.html"><span class="template-label">04 · PLAYFUL</span><span class="template-preview"><b>GOOD DAY CLUB ☀</b><strong>More joy,<br><i>every day!</i></strong><small>COLORFUL · FRIENDLY · FUN</small></span><span class="template-use">View template page <b>↗</b></span></a>
+          <a class="template-card template-luxe" href="template-luxe.html"><span class="template-label">05 · LUXE</span><span class="template-preview"><b>ATELIER No. 8</b><strong>Considered<br><i>by design.</i></strong><small>REFINED · QUIET · ELEGANT</small></span><span class="template-use">View template page <b>↗</b></span></a>
+          <a class="template-card template-nature" href="template-nature.html"><span class="template-label">06 · NATURE</span><span class="template-preview"><b>ROOT & RIVER</b><strong>Grow into<br><i>good things.</i></strong><small>EARTHY · ORGANIC · GROUNDED</small></span><span class="template-use">View template page <b>↗</b></span></a>
         </div>
-      </section>
-      <section class="ticker">
-        <span>✳</span> A real website, made from your words<span class="ticker-dot">·</span> Your style, your colors, your story<span class="ticker-dot">·</span> Ready to preview and download<span>✳</span>
-      </section>
-      <section class="how-section" id="how-it-works">
-        <div class="section-heading">
-          <div>
-            <div class="eyebrow">
-              SIMPLE BY DESIGN
-            </div>
-            <h2>
-              From blank page<br>to <em>brand new.</em>
-            </h2>
+      </div>
+    </section>
+
+    <section class="builder-section section-wrap" id="builder">
+      <div class="section-heading builder-heading"><div><p class="eyebrow">YOUR TURN</p><h2>Make your <em>website.</em></h2><p class="builder-subtitle">Choose a template, fill in your details, and preview the result.</p></div><div class="builder-assurance"><span>✦</span> No account needed<br>Images stay on your device</div></div>
+
+      <div class="builder-layout">
+        <form class="brief-form" id="briefForm">
+          <div class="form-heading"><div><span class="form-kicker">PROJECT BRIEF</span><h3>What are we making?</h3></div><span class="required-note">* REQUIRED</span></div>
+
+          <div class="field"><label for="siteName">Website or business name *</label><input id="siteName" name="siteName" required maxlength="60" placeholder="e.g. Sunday Studio"></div>
+          <div class="field"><label for="description">Describe your website *</label><textarea id="description" name="description" required maxlength="600" placeholder="What do you do? What makes it special? Give us the details."></textarea><small>Write naturally. Include the key information visitors should know.</small></div>
+
+          <div class="field-row">
+            <div class="field"><label for="audience">Who is it for?</label><input id="audience" name="audience" maxlength="160" placeholder="e.g. Local families"></div>
+            <div class="field"><label for="goal">Main website goal</label><select id="goal" name="goal"><option value="contact">Get inquiries</option><option value="booking">Get bookings</option><option value="sales">Sell products</option><option value="portfolio">Showcase work</option><option value="information">Share information</option></select></div>
           </div>
-          <p>
-            No design background? No problem.<br>Just bring the idea. Forma handles the first draft.
-          </p>
-        </div>
-        <div class="steps-grid">
-          <article class="step-card">
-            <div class="step-top">
-              <span>01</span><span class="step-icon">✎</span>
-            </div>
-            <h3>
-              Tell us about it
-            </h3>
-            <p>
-              Share your name, what you offer, and the people you want to reach.
-            </p>
-          </article>
-          <article class="step-card">
-            <div class="step-top">
-              <span>02</span><span class="step-icon">✳</span>
-            </div>
-            <h3>
-              Make it yours
-            </h3>
-            <p>
-              Choose a look, pick a color, and see your site come together live.
-            </p>
-          </article>
-          <article class="step-card">
-            <div class="step-top">
-              <span>03</span><span class="step-icon">↗</span>
-            </div>
-            <h3>
-              Take it with you
-            </h3>
-            <p>
-              Preview on any screen and download your ready-to-use website.
-            </p>
-          </article>
-        </div>
-      </section>
-      <section class="examples-section" id="examples">
-        <div class="examples-heading">
-          <div>
-            <div class="eyebrow">
-              A FEW PLACES TO START
-            </div>
-            <h2>
-              One idea. <em>Endless directions.</em>
-            </h2>
+
+          <div class="field"><label for="services">Products or services</label><textarea class="short-textarea" id="services" name="services" maxlength="300" placeholder="Separate items with commas: Group classes, workshops, private sessions"></textarea><small>We’ll turn these into clear service cards on the Services page.</small></div>
+          <div class="field"><label for="details">More details to include</label><textarea class="short-textarea" id="details" name="details" maxlength="400" placeholder="Opening hours, FAQs, delivery info, booking notes…"></textarea></div>
+
+          <div class="field-row">
+            <div class="field"><label for="email">Contact email</label><input id="email" name="email" type="email" placeholder="hello@example.com"></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="+1 555 010 1234"></div>
           </div>
-          <a href="#creator" class="text-link">Make your own <span>↗</span></a>
-        </div>
-        <div class="example-grid">
-          <button class="example-card example-studio" data-kind="Small business" data-style="Editorial">
-            <span class="example-meta">01 / WELLNESS</span><span class="example-display">A slower kind<br>of <i>Sunday.</i></span><span class="example-bottom">STUDIO WEBSITE<b>Try this look ↗</b></span>
-          </button>
-          <button class="example-card example-table" data-kind="Restaurant / café" data-style="Luxe">
-            <span class="example-meta">02 / FOOD & DRINK</span><span class="example-display">Gather<br><i>around.</i></span><span class="example-bottom">RESTAURANT WEBSITE<b>Try this look ↗</b></span>
-          </button>
-          <button class="example-card example-work" data-kind="Portfolio" data-style="Bold">
-            <span class="example-meta">03 / CREATIVE</span><span class="example-display">Make room<br>for <i>good work.</i></span><span class="example-bottom">PORTFOLIO WEBSITE<b>Try this look ↗</b></span>
-          </button>
-        </div>
-      </section>
-      <section class="creator-section" id="creator">
-        <div class="creator-heading">
-          <div>
-            <div class="eyebrow">
-              YOUR TURN
-            </div>
-            <h2>
-              Let's make your <em>website.</em>
-            </h2>
-            <p>
-              Start with the basics. Add the details that make it yours.
-            </p>
+          <div class="field-row">
+            <div class="field"><label for="location">Location</label><input id="location" name="location" maxlength="120" placeholder="Brooklyn, New York"></div>
+            <div class="field"><label for="social">Social profile URL</label><input id="social" name="social" type="url" placeholder="https://instagram.com/yourbrand"></div>
           </div>
-          <div class="creator-note">
-            <span>✦</span> No code. No blank canvas.<br>Just your next big thing.
+          <div class="field"><label for="tagline">Short tagline</label><input id="tagline" name="tagline" maxlength="100" placeholder="A little more thoughtful, every day"></div>
+
+          <div class="field-row upload-row">
+            <div class="field"><label for="logoUpload">Your logo <span class="optional">OPTIONAL</span></label><label class="upload-box" for="logoUpload"><span class="upload-icon">↑</span><span><b>Choose a logo</b><small>PNG, JPG or WebP · 8 MB max</small></span></label><input class="file-input" id="logoUpload" type="file" accept="image/png,image/jpeg,image/webp"><div class="upload-list" id="logoList"></div></div>
+            <div class="field"><label for="photoUpload">Your photos <span class="optional">UP TO 4</span></label><label class="upload-box" for="photoUpload"><span class="upload-icon">＋</span><span><b>Choose photos</b><small>First image is the hero; others form a gallery</small></span></label><input class="file-input" id="photoUpload" type="file" accept="image/png,image/jpeg,image/webp" multiple><div class="upload-list" id="photoList"></div></div>
           </div>
-        </div>
-        <section class="workspace">
-          <form class="panel" id="form">
-            <div class="panel-head">
-              <div class="section-title">
-                Your website details
-              </div>
-              <div class="step">
-                PROJECT BRIEF
-              </div>
-            </div>
-            <div class="field">
-              <label class="label" for="name">
-                What is your website called?
-              </label>
-              <input class="input" id="name" placeholder="e.g. Sunday Studio" required maxlength="50">
-              <p class="hint">
-                A brand name, business, or project title.
-              </p>
-            </div>
-            <div class="field">
-              <label class="label" for="description">
-                What should it be about?
-              </label>
-              <textarea class="textarea" id="description" placeholder="A warm, welcoming yoga studio in Brooklyn offering small group classes for all levels..." required maxlength="500"></textarea>
-              <p class="hint">
-                A few details help make your website feel like yours.
-              </p>
-            </div>
-            <div class="field">
-              <label class="label" for="goal">
-                What should your website help people do?
-              </label>
-              <select class="select" id="goal">
-                <option value="Get in touch">
-                  Contact or ask about my business
-                </option>
-                <option value="Book now">
-                  Book an appointment or class
-                </option>
-                <option value="Shop now">
-                  Browse or buy products
-                </option>
-                <option value="View my work">
-                  Explore my portfolio
-                </option>
-                <option value="Learn more">
-                  Learn about my project
-                </option>
-              </select>
-            </div>
-            <div class="upload-grid">
-              <div class="field">
-                <label class="label" for="logoUpload">
-                  Add your logo <span class="optional">OPTIONAL</span>
-                </label>
-                <label class="upload-box" for="logoUpload">
-                  <span class="upload-icon">↑</span><span><strong>Choose a logo</strong><small>PNG, JPG or WebP</small></span>
-                </label>
-                <input class="file-input" id="logoUpload" type="file" accept="image/png,image/jpeg,image/webp">
-                <div class="upload-preview" id="logoPreview">
-                </div>
-              </div>
-              <div class="field">
-                <label class="label" for="photoUpload">
-                  Add your pictures <span class="optional">UP TO 4</span>
-                </label>
-                <label class="upload-box" for="photoUpload">
-                  <span class="upload-icon">＋</span><span><strong>Choose photos</strong><small>First is the main photo; others make a gallery</small></span>
-                </label>
-                <input class="file-input" id="photoUpload" type="file" accept="image/png,image/jpeg,image/webp" multiple>
-                <div class="upload-preview" id="photoPreview">
-                </div>
-              </div>
-            </div>
-            <div class="field">
-              <label class="label" for="requirements">
-                Anything else to include?
-              </label>
-              <textarea class="textarea compact" id="requirements" placeholder="Opening hours, FAQs, booking details, important messages…" maxlength="350"></textarea>
-              <p class="hint">
-                Add details people should see on your website.
-              </p>
-            </div>
-            <div class="row">
-              <div class="field">
-                <label class="label" for="tagline">
-                  Short tagline <span class="optional">OPTIONAL</span>
-                </label>
-                <input class="input" id="tagline" placeholder="A little more thoughtful, every day" maxlength="80">
-              </div>
-              <div class="field">
-                <label class="label" for="email">
-                  Contact email
-                </label>
-                <input class="input" id="email" type="email" placeholder="hello@example.com">
-              </div>
-            </div>
-            <div class="field">
-              <label class="label" for="audience">
-                Who is this website for?
-              </label>
-              <input class="input" id="audience" placeholder="e.g. Busy professionals, first-time visitors" maxlength="140">
-            </div>
-            <div class="field">
-              <label class="label" for="offerings">
-                Products or services
-              </label>
-              <textarea class="textarea compact" id="offerings" placeholder="List a few items separated by commas: Group classes, private sessions, workshops" maxlength="300"></textarea>
-              <p class="hint">
-                These become feature cards on the generated website.
-              </p>
-            </div>
-            <div class="row">
-              <div class="field">
-                <label class="label" for="location">
-                  Location <span class="optional">OPTIONAL</span>
-                </label>
-                <input class="input" id="location" placeholder="Brooklyn, New York" maxlength="100">
-              </div>
-              <div class="field">
-                <label class="label" for="phone">
-                  Phone <span class="optional">OPTIONAL</span>
-                </label>
-                <input class="input" id="phone" type="tel" placeholder="+1 555 012 3456" maxlength="30">
-              </div>
-            </div>
-            <div class="field">
-              <label class="label" for="social">
-                Social profile link <span class="optional">OPTIONAL</span>
-              </label>
-              <input class="input" id="social" type="url" placeholder="https://instagram.com/yourbrand" maxlength="200">
-            </div>
-            <div class="row">
-              <div class="field">
-                <label class="label" for="kind">
-                  Website type
-                </label>
-                <select class="select" id="kind">
-                  <option>
-                    Small business
-                  </option>
-                  <option>
-                    Portfolio
-                  </option>
-                  <option>
-                    Online store
-                  </option>
-                  <option>
-                    Restaurant / café
-                  </option>
-                  <option>
-                    Event
-                  </option>
-                  <option>
-                    Personal brand
-                  </option>
-                  <option>
-                    Nonprofit
-                  </option>
-                  <option>
-                    Product / startup
-                  </option>
-                </select>
-              </div>
-              <div class="field">
-                <label class="label" for="style">
-                  Look and feel
-                </label>
-                <select class="select" id="style">
-                  <option value="Editorial">
-                    Warm & editorial
-                  </option>
-                  <option value="Minimal">
-                    Clean & minimal
-                  </option>
-                  <option value="Bold">
-                    Bold & energetic
-                  </option>
-                  <option value="Playful">
-                    Playful & bright
-                  </option>
-                  <option value="Luxe">
-                    Elegant & refined
-                  </option>
-                </select>
-              </div>
-            </div>
-            <div class="field">
-              <label class="label">
-                Choose an accent color
-              </label>
-              <div class="colors">
-                <button type="button" class="swatch active" aria-label="Olive green" data-color="#d7f46a" style="background:#d7f46a">
-                </button>
-                <button type="button" class="swatch" aria-label="Terracotta" data-color="#e99571" style="background:#e99571">
-                </button>
-                <button type="button" class="swatch" aria-label="Sky blue" data-color="#8ac9e7" style="background:#8ac9e7">
-                </button>
-                <button type="button" class="swatch" aria-label="Lavender" data-color="#c4adee" style="background:#c4adee">
-                </button>
-                <button type="button" class="swatch" aria-label="Rose" data-color="#ed9dab" style="background:#ed9dab">
-                </button>
-              </div>
-            </div>
-            <div class="actions">
-              <button class="generate" id="generate" type="submit">
-                <span>✦</span> Generate my website<span class="arrow">↗</span>
-              </button>
-              <p class="secure">
-                No account needed · Yours to keep and customize
-              </p>
-            </div>
-          </form>
-          <div class="preview">
-            <div class="preview-bar">
-              <div class="tabs">
-                <div class="tab active">
-                  LIVE PREVIEW
-                </div>
-              </div>
-              <div class="tools">
-                <button type="button" class="tool device active" data-width="100%">
-                  Desktop
-                </button>
-                <button type="button" class="tool device" data-width="768px">
-                  Tablet
-                </button>
-                <button type="button" class="tool device" data-width="390px">
-                  Mobile
-                </button>
-                <button type="button" class="tool" id="refresh">
-                  ↻ Refresh
-                </button>
-                <button type="button" class="tool" id="download">
-                  ↓ Download
-                </button>
-              </div>
-            </div>
-            <div class="viewport" id="viewport">
-              <div class="blank" id="blank">
-                <div class="spark">
-                  ✳
-                </div>
-                <h2>
-                  Your site will show up here
-                </h2>
-                <p>
-                  Fill in a few details and we'll turn your idea into a real, ready-to-use website.
-                </p>
-              </div>
-            </div>
-            <div class="preview-status">
-              <div class="status-left">
-                <span class="status-dot" id="dot"></span><span id="status">WAITING FOR YOUR BRIEF</span>
-              </div>
-              <span id="dimensions">PREVIEW · RESPONSIVE</span>
-            </div>
+
+          <div class="field color-field"><label for="accentColor">Accent color</label><div class="color-picker"><input id="accentColor" type="color" value="#7c9a68"><span id="colorValue">#7c9a68</span><span class="color-note">Used for buttons and highlights</span></div></div>
+          <input id="templateChoice" type="hidden" value="editorial">
+          <button class="button button-dark generate-button" id="generateButton" type="submit">Generate my four-page site <span aria-hidden="true">↗</span></button>
+          <p class="privacy-note">Your brief and photos are processed in this browser.</p>
+        </form>
+
+        <section class="preview-panel" aria-label="Website preview">
+          <div class="preview-header"><div><span class="preview-live-dot"></span> LIVE PREVIEW</div><label for="pageSelect" class="sr-only">Preview page</label><select id="pageSelect"><option value="index.html">Home page</option><option value="about.html">About page</option><option value="services.html">Services page</option><option value="contact.html">Contact page</option></select></div>
+          <div class="live-device-toolbar" role="group" aria-label="Live preview device size">
+            <span>VIEW AS</span>
+            <button class="live-device-button is-active" type="button" data-preview-device="desktop" aria-pressed="true">▭ Desktop</button>
+            <button class="live-device-button" type="button" data-preview-device="tablet" aria-pressed="false">▯ Tablet</button>
+            <button class="live-device-button" type="button" data-preview-device="phone" aria-pressed="false">▯ Phone</button>
+            <small id="liveDeviceStatus" aria-live="polite">Desktop · 100%</small>
           </div>
+          <div class="preview-frame-wrap" id="previewWrap"><div class="preview-empty"><span>✳</span><h3>Your site appears here</h3><p>Choose a template and enter your brief to generate all four pages.</p></div></div>
+          <div class="preview-footer"><span id="previewStatus">Waiting for your brief</span><button id="downloadButton" class="download-button" type="button" disabled>Download website ZIP ↓</button></div>
         </section>
-      </section>
-      <footer class="site-footer">
-        <a class="brand" href="#home"><span class="mark">✳</span> forma</a><span>A good place to start making things.</span>
-        <nav>
-          <a href="#how-it-works">How it works</a><a href="#examples">Examples</a><a href="#creator">Create a website</a>
-        </nav>
-      </footer>
-    </main>
-    <div class="toast" id="toast">
-    </div>
-    <script src="script.js" defer></script>
-  </body>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer"><a class="brand" href="#home"><img src="assets/tree-logo.svg" alt="" class="brand-mark"><span>forma</span></a><span>Make something real.</span><a href="#builder">Back to the builder ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
 </html>

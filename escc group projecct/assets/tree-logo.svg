@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Forma geometric tree mark</title>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#152b29"/>
+      <stop offset="1" stop-color="#203a34"/>
+    </linearGradient>
+    <linearGradient id="canopy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a8cb70"/>
+      <stop offset=".48" stop-color="#64ad78"/>
+      <stop offset="1" stop-color="#327c69"/>
+    </linearGradient>
+    <clipPath id="crown"><circle cx="64" cy="60" r="48"/></clipPath>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#ground)"/>
+  <circle cx="64" cy="60" r="48" fill="url(#canopy)"/>
+  <g clip-path="url(#crown)" fill="none" stroke="#18332f" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 111V58M64 70L43 48M64 65l21-25M64 84L35 70M64 81l32-17M64 49L54 25M64 49l14-25M64 57L31 36M64 58l36-24M64 86L24 86M64 88l43-3" stroke-width="5.5"/>
+    <path d="M64 53L42 19M64 53l24-33M45 49L20 48M43 48l5-30M85 40l24-9M85 40l-1-27M35 70L13 58M35 70l-8 24M96 64l17-19M96 64l13 24M64 85l-23 29M64 85l28 30" stroke-width="3.4"/>
+    <path d="M64 60L44 41 56 29 64 49 73 30 85 40 67 61 95 57 97 67 66 73 83 91 75 98 64 82 54 101 45 94 60 73 33 82 29 72Z" fill="#d2e79a" fill-opacity=".24" stroke-width="2.4"/>
+    <path d="M17 49l26-1-8 22-21-12ZM42 19l21 34-20-12ZM78 24l7 16-21 20ZM96 57l17-12-4 19-13 0ZM24 86l11-16 29 15-40 1ZM66 73l30-9 11 24-43-3ZM40 112l24-27-1 44ZM92 115L64 85l3 44Z" fill="#8bbb68" fill-opacity=".4" stroke-width="2"/>
+  </g>
+  <path d="M64 111v9m-20 0h40" fill="none" stroke="#18332f" stroke-width="5" stroke-linecap="round"/>
+</svg>
